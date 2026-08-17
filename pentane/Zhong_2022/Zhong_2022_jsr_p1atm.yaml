@@ -4,7 +4,7 @@ file-authors:
 file-version: 0
 chemked-version: 0.5.0
 reference:
-  doi: doi.org/10.1016/j.combustflame.2021.111678
+  doi: 10.1016/j.combustflame.2021.111678
   authors:
     - name: Anhao Zhong
     - name: Zeyan Qiu
